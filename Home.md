@@ -1,14 +1,12 @@
 Welcome to the puppet wiki!
 
 
-Puppet 5 Beginner's Guide - Third Edition
-3 REVIEWS
-by John Arundel
- publisher logo Puppet 5 – The Complete Beginner’s Guide
+Puppet 5 Beginner's Guide - Third Edition   BooK,
+by John Arundel  , Release Date: October 2017     
+
+ Puppet 5 – The Complete Beginner’s Guide     
 by John Arundel
 Published by Packt Publishing, 2018
-
-
 
 Puppet Essentials for Beginners   (3 vm learning)
 by Anirban Saha
