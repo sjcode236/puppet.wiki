@@ -39,9 +39,12 @@ Publisher: Packt Publishing
 Published: March 2018   
 video    
 
+Mastering Puppet - Second Edition
+2 REVIEWS
+by Thomas Uphill
+Publisher: Packt Publishing
+Published: February 2016
+book
 
 
-
-
-===============================================
 
