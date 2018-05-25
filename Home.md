@@ -33,10 +33,15 @@ Puppet 5 – The Complete Beginner’s Guide
 by John Arundel
 Published by Packt Publishing, 2018    
 
-Puppet 5 – From Beginner to Pro   
-0 REVIEWS
-Publisher: Packt Publishing   
-Published: March 2018
-video
+Puppet 5 – From Beginner to Pro     
+0 REVIEWS  
+Publisher: Packt Publishing       
+Published: March 2018   
+video    
+
+
+
+
+
 ===============================================
 
